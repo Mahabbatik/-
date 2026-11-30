@@ -24,6 +24,7 @@
       <a href="#my">Мои книги</a>
     </nav>
     <p id="auth">Гость. <button id="login-btn" type="button">Войти</button></p>
+    <p id="messages" class="error"></p>
   </header>
 
   <main>
@@ -142,10 +143,9 @@
 
     <section id="my">
       <h2>Мои книги</h2>
-      <ul id="my-list">
-        <li data-book-id="2">Мастер и Маргарита <span class="due">вернуть до 30.11</span></li>
-        <li data-book-id="3">Солярис <span class="due">вернуть до 05.12</span></li>
-      </ul>
+      <ul id="my-list"></ul>
+      <h3>История</h3>
+      <ul id="history-list"></ul>
     </section>
   </main>
 
@@ -153,8 +153,8 @@
     <small>© Городская библиотека, <span id="year">2020</span></small>
   </footer>
 
-  <!-- С раздела 3 подключаем свой скрипт: уберите комментарий и создайте app.js рядом -->
-  <script src="app.js" defer></script> 
-
+  <script src="data.js" defer></script>
+  <script src="library.js" defer></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
